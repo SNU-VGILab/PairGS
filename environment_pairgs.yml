@@ -1,0 +1,11 @@
+name: PairGS
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.18
+  - pip
+  - setuptools
+  - wheel
+  - ninja
+  - pip:
+      - -r requirements.txt

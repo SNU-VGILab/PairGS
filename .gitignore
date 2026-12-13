@@ -1,0 +1,66 @@
+# Python bytecode and package artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+.python-version
+
+# Test, coverage, and lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# CUDA/C++ build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.d
+*.dylib
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+.ninja_deps
+.ninja_log
+
+# Local experiment outputs and logs
+output/
+logs/
+runs/
+wandb/
+*.log
+
+# Machine-specific configuration and secrets
+configs/paths_test.sh
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Patch and temporary files
+*.orig
+*.rej
