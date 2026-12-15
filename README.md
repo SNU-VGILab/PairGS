@@ -22,6 +22,11 @@ Seoul National University, Republic of Korea
 This repository is the official PyTorch implementation of **PairGS**
 (*Relation-Centric Open-Vocabulary 3D Gaussian Segmentation*, WACV 2027).
 
+## News
+
+- **[2026.12]** Code released with an optimized implementation. PairGS now runs
+  **3–4× faster** than in the paper! See [docs/IMPROVEMENTS.md](docs/IMPROVEMENTS.md) for details.
+
 ## Installation
 
 Tested on Linux with CUDA 12.1 and an NVIDIA RTX 6000 Ada.
