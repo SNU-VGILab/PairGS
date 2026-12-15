@@ -14,6 +14,7 @@ Seoul National University, Republic of Korea
 
 [![arXiv](https://img.shields.io/badge/arXiv-2607.01140-b31b1b.svg)](https://arxiv.org/abs/2607.01140)
 [![Project Page](https://img.shields.io/badge/Project-Page-1f72b8.svg)](https://eunsungcha.github.io/PairGS-web/)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-ffc107.svg)](https://huggingface.co/collections/silca3553/pairgs)
 
 <img src="assets/teaser.jpg" width="100%" alt="PairGS teaser">
 
