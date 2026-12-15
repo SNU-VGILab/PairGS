@@ -8,7 +8,7 @@
 [Hyunjoon Lee](https://jjoonii.github.io/)<sup>\*</sup> &nbsp;&nbsp;
 [Jaesik Park](https://jaesik.info/)<sup>†</sup>
 
-Seoul National University, Republic of Korea
+Seoul National University
 
 <sup>\*</sup>Equal contribution &nbsp;&nbsp; <sup>†</sup>Corresponding author
 
